@@ -1,0 +1,19 @@
+{
+  "name": "proses-kontrol-local",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test web/core.test.js web/drawing-assets.test.js web/drawing-crop.test.js web/drawing-markers.test.js web/drawing-stamps.test.js web/excel-export.test.js web/excel-import.test.js web/reference-lifecycle.test.js web/server.test.js"
+  },
+  "dependencies": {
+    "exceljs": "4.4.0",
+    "jszip": "3.10.2",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "4.8.69"
+  }
+}
