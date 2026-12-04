@@ -5,3 +5,5 @@ coverage/
 data/
 teknik resim/
 *.sqlite*
+*.xls
+*.xlsx
