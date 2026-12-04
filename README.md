@@ -23,7 +23,7 @@ New-NetFirewallRule -DisplayName "Proses Kontrol Web (Private LAN)" -Direction I
 
 Sunucu yerel ağa bağlanır; uygulamayı internete yönlendirmeyin. Varsayılan HTTP bağlantısı şifreli değildir; yalnızca güvendiğiniz özel ağda kullanın. HTTPS için `PROCESS_CONTROL_TLS_KEY` ve `PROCESS_CONTROL_TLS_CERT` ortam değişkenleriyle sertifika dosyalarını sunucuya tanıtabilirsiniz.
 
-Yedekleme ve geri yükleme **Yönetim** bölümündedir. **Raporlama** ekranında CSV veri tablosunun yanında, proje kökündeki `763- T1N D0CW1046 Erkek Kama.xlsx` dosyasını şablon olarak kullanan bir `.xlsx` çıktısı da alabilirsiniz. Seçilen web kayıtları şablonun **SERİ BAŞI** sayfasındaki eski satırların yerine yazılır; hücre biçimleri, sayfa görünümü, logolar, çizimler ve diğer sayfalar korunur; kaynak dosya değiştirilmez. Ölçü adları şablondaki gruplarla eşleştirilir (ör. `Ø5 ±0,2` ikinci gruba gider); kaydı olmayan ölçüler boş kalır. İlk ölçünün limitleri dışa aktarılan dosyada -0,3/+0,3 olur. Şablon D0CW1046 ve en fazla iki ölçümle sınırlıdır; uygulamada tutulmayan Kırma/Granül alanı boş kalır.
+Yedekleme ve geri yükleme **Yönetim** bölümündedir. **Raporlama** ekranında CSV veri tablosunun yanında, proje kökündeki `763- T1N D0CW1046 Erkek Kama.xlsx` dosyasını şablon olarak kullanan bir `.xlsx` çıktısı da alabilirsiniz. Bu Excel şablonu müşteri verisi içerebildiğinden herkese açık GitHub deposuna eklenmez; dışa aktarma için yetkili bir kopyayı proje köküne yerel olarak koyun (`.gitignore` Excel dosyalarını dışarıda tutar). Seçilen web kayıtları şablonun **SERİ BAŞI** sayfasındaki eski satırların yerine yazılır; hücre biçimleri, sayfa görünümü, logolar, çizimler ve diğer sayfalar korunur; kaynak dosya değiştirilmez. Ölçü adları şablondaki gruplarla eşleştirilir (ör. `Ø5 ±0,2` ikinci gruba gider); kaydı olmayan ölçüler boş kalır. İlk ölçünün limitleri dışa aktarılan dosyada -0,3/+0,3 olur. Şablon D0CW1046 ve en fazla iki ölçümle sınırlıdır; uygulamada tutulmayan Kırma/Granül alanı boş kalır.
 
 Yeni referans oluştururken isteğe bağlı **Kalıp No** ekleyebilirsiniz; bu numara referans ekranlarında `Kalıp No - Parça numarası` biçiminde gösterilir (ör. `516 - R0CVP016`). **Excel'den içe aktar** ile `.xlsx` dosyasındaki tanınan parça alanlarını ve ölçü planını forma alabilirsiniz; `Kalıp No` başlıklı sütun da aktarılır. Gömülü teknik resim görseli bulunursa önizlemeye eklenir. Aktarım en iyi çaba yöntemiyle çalışır; alanları gözden geçirip eksikleri tamamladıktan sonra referansı siz kaydedersiniz. Yüklenen dosya yerel uygulama tarafından geçici olarak okunur, saklanmaz ve internet üzerinden gönderilmez.
 
@@ -42,3 +42,5 @@ PDF teknik resimlerde sayfalar arasında gezilebilir. Bir teknik resim dosyasın
 ```powershell
 npm test
 ```
+
+Excel içe/dışa aktarma testleri de aynı yerel şablon dosyasını kullandığından, dosya bulunmuyorsa bu testler çalışmaz. Müşteri dosyası GitHub'a eklenmemelidir.
